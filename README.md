@@ -11,5 +11,6 @@ Stuff I've been working on:
 - a TypeScript scraper that pulls product info off websites and turns it into a catalog
 - REST APIs
 - websites in Next.js and Astro
+- running my own servers and messing with my homelab
 
 Most of my repos are private. A lot of it is my own projects and some of it was for private companies, so the graph is going to show a lot more than you can click on. What's public is mostly small tools and stuff I made while I was first starting.
